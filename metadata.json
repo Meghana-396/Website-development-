@@ -1,0 +1,6 @@
+{
+  "name": "Beginner's Website Building Guide",
+  "description": "An interactive tutorial and live sandbox playground that teaches absolute beginners how to build their first website, with an AI tutor powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
